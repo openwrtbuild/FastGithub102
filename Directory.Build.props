@@ -2,6 +2,7 @@
 	<PropertyGroup>
 		<Version>1.0.2</Version>
 		<Nullable>enable</Nullable>
+		<TargetFramework>net7.0</TargetFramework>
 		<Description>github定制版的dns服务，解析github最优的ip</Description>
 		<Copyright>https://github.com/xljiulang/FastGithub</Copyright>
 	</PropertyGroup>
