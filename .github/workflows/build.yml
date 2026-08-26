@@ -59,7 +59,7 @@ jobs:
         dotnet restore FastGithub.sln
         dotnet build FastGithub.sln --configuration Release
 
-    - name: Publish single-file artifacts with UI
+    - name: Publish single-file artifacts
       shell: bash
       run: |
         # 发布主程序
